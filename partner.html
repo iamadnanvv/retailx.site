@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Join the RetailX partner network. Share your skills, review your details, and complete registration through our secure payment and WhatsApp steps.">
+  <meta name="theme-color" content="#FAFAF9">
+  <title>Partner With Us — RetailX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--bg:#FAFAF9;--ink:#0B0B0E;--violet:#5B4FE0;--violet-deep:#453BC2;--lime:#D4FF3D;--line:#E4E4E1;--muted:#6B6B70;--green:#25D366}
+    *{-webkit-font-smoothing:antialiased}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,sans-serif;line-height:1.6}
+    .font-display{font-family:'Space Grotesk',sans-serif}.font-mono{font-family:'JetBrains Mono',monospace}
+    .btn-primary{background:var(--ink);color:var(--lime);transition:.25s;box-shadow:0 12px 22px rgba(11,11,14,.12)}
+    .btn-primary:hover{background:var(--violet-deep);color:#fff;transform:translateY(-2px)}
+    .btn-whatsapp{background:var(--green);color:#fff;transition:.25s}
+    .btn-whatsapp:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(37,211,102,.25)}
+    .field{width:100%;border:1px solid var(--line);border-radius:12px;background:#fff;padding:.85rem 1rem;transition:border-color .2s,box-shadow .2s}
+    .field:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 3px rgba(91,79,224,.12)}
+    .field::placeholder{color:#A8A8AC}
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+    .step-card{border:1px solid var(--line);background:rgba(255,255,255,.82);border-radius:24px;box-shadow:0 24px 70px -50px rgba(11,11,14,.35)}
+    .summary-row{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--line);padding:.8rem 0}
+    .summary-row:last-child{border-bottom:0}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="border-b border-[color:var(--line)] bg-[color:var(--bg)]/90">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-6">
+      <a href="/" class="font-display text-lg font-bold tracking-tight">RetailX<span style="color:var(--violet)">.</span></a>
+      <a href="/#intake" class="font-mono text-[10px] uppercase tracking-[.16em] text-[color:var(--muted)] hover:text-[color:var(--violet)]">Need a website? Get a quote →</a>
+    </div>
+  </header>
+  <main>
+    <section class="px-5 pb-12 pt-16 sm:px-6 sm:pb-16 sm:pt-24">
+      <div class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1fr_.85fr]">
+        <div>
+          <span class="inline-flex items-center gap-2 rounded-full border border-[color:var(--violet)]/20 bg-[color:var(--violet)]/5 px-4 py-2 font-mono text-[10px] uppercase tracking-[.16em] text-[color:var(--violet)]"><span class="h-2 w-2 rounded-full" style="background:var(--lime)"></span>Grow with RetailX</span>
+          <h1 class="mt-6 max-w-2xl font-display text-5xl font-bold leading-[1.04] tracking-tight sm:text-6xl">Good work gets better <span style="color:var(--violet)">together.</span></h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-[color:var(--muted)]">Are you a freelancer, specialist, or independent professional? Tell us what you do and register your interest in joining the RetailX partner network.</p>
+          <a href="#register" class="btn-primary mt-8 inline-flex rounded-full px-7 py-4 font-mono text-xs uppercase tracking-[.15em]">Partner With Us <span class="ml-3" aria-hidden="true">↓</span></a>
+          <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 font-mono text-[10px] uppercase tracking-wider text-[color:var(--muted)]"><span>01 · Share your details</span><span>02 · Review & pay</span><span>03 · Submit on WhatsApp</span></div>
+        </div>
+        <aside class="rounded-[28px] border border-[color:var(--line)] p-7 sm:p-9" style="background:linear-gradient(145deg,rgba(91,79,224,.08),rgba(212,255,61,.16))">
+          <div class="font-mono text-xs uppercase tracking-[.18em]" style="color:var(--violet)">A straightforward start</div>
+          <h2 class="mt-4 font-display text-3xl font-bold">Your expertise belongs in the conversation.</h2>
+          <p class="mt-4 text-[color:var(--muted)]">Share your skills and expected charges. You’ll review everything before leaving to pay, then send your application to our team on WhatsApp.</p>
+          <p class="mt-6 border-t border-[color:var(--ink)]/10 pt-5 text-sm text-[color:var(--muted)]">Payment is handled by Razorpay. We don’t receive payment confirmation on this page, so your WhatsApp application will be marked <strong class="text-[color:var(--ink)]">Pending</strong> until our team verifies it.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="register" class="border-t border-[color:var(--line)] px-5 py-16 sm:px-6 sm:py-24">
+      <div class="mx-auto max-w-3xl">
+        <div class="mb-8">
+          <span class="font-mono text-[10px] uppercase tracking-[.18em]" style="color:var(--violet)">Partner registration</span>
+          <h2 class="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl">Let’s get to know you.</h2>
+          <p class="mt-3 text-[color:var(--muted)]">Complete the form to review your application and continue to the payment step.</p>
+        </div>
+        <form id="partner-form" class="step-card space-y-6 p-5 sm:p-9" novalidate>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+              <label for="full-name" class="mb-2 block text-sm font-semibold">Full name <span class="text-red-600">*</span></label>
+              <input class="field" id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Your full name" minlength="2" maxlength="100" required>
+            </div>
+            <div>
+              <label for="email" class="mb-2 block text-sm font-semibold">Email address <span class="text-red-600">*</span></label>
+              <input class="field" id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+            </div>
+            <div>
+              <label for="phone" class="mb-2 block text-sm font-semibold">WhatsApp / mobile number <span class="text-red-600">*</span></label>
+              <input class="field" id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" minlength="7" maxlength="20" required aria-describedby="phone-hint">
+              <p id="phone-hint" class="mt-2 text-xs text-[color:var(--muted)]">Include your country code if you’re outside India.</p>
+            </div>
+            <div>
+              <label for="charges" class="mb-2 block text-sm font-semibold">Expected charges (₹) <span class="text-red-600">*</span></label>
+              <input class="field" id="charges" name="charges" type="number" inputmode="decimal" min="0" max="100000000" step="0.01" placeholder="e.g. 5000" required>
+            </div>
+          </div>
+          <div>
+            <label for="services" class="mb-2 block text-sm font-semibold">Services or skills offered <span class="font-normal text-[color:var(--muted)]">(optional)</span></label>
+            <textarea class="field resize-y" id="services" name="services" rows="3" maxlength="1000" placeholder="Tell us about your skills, services, or experience"></textarea>
+          </div>
+          <p id="form-error" class="hidden text-sm font-medium text-red-700" role="alert"></p>
+          <button type="submit" class="btn-primary w-full rounded-full px-6 py-4 font-mono text-xs uppercase tracking-[.15em] sm:w-auto">Review registration →</button>
+          <p class="text-xs text-[color:var(--muted)]">Your information stays in this browser until you choose to open WhatsApp. This page does not store or transmit your registration.</p>
+        </form>
+
+        <section id="review-step" class="step-card mt-6 hidden p-5 sm:p-9" aria-labelledby="review-title" aria-live="polite">
+          <div class="font-mono text-[10px] uppercase tracking-[.18em]" style="color:var(--violet)">Step 2 · Review & payment</div>
+          <h2 id="review-title" class="mt-2 font-display text-2xl font-bold">Review your registration</h2>
+          <p class="mt-2 text-sm text-[color:var(--muted)]">Check these details before continuing. You can go back and make changes.</p>
+          <dl id="registration-summary" class="mt-5 rounded-2xl border border-[color:var(--line)] bg-white px-4"></dl>
+          <div class="mt-5 rounded-2xl border border-[color:var(--violet)]/20 bg-[color:var(--violet)]/5 p-4 sm:p-5">
+            <div class="font-mono text-[10px] uppercase tracking-[.15em]" style="color:var(--violet)">Joining charges</div>
+            <p class="mt-2 font-semibold">The applicable amount is shown on the secure Razorpay checkout.</p>
+            <p class="mt-1 text-sm text-[color:var(--muted)]">Your expected charges above are your rate expectations; they are not the joining fee. Please review the amount on Razorpay before paying.</p>
+          </div>
+          <p class="mt-5 text-sm text-[color:var(--muted)]">Select <strong class="text-[color:var(--ink)]">Pay &amp; Join Us</strong> to open Razorpay in a new tab. Complete checkout there, then return here to submit your application on WhatsApp. Payment status is not automatically verified on this website.</p>
+          <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+            <button id="pay-button" type="button" class="btn-primary rounded-full px-6 py-4 text-center font-mono text-xs uppercase tracking-[.12em]">Pay &amp; Join Us ↗</button>
+            <button id="edit-button" type="button" class="rounded-full border border-[color:var(--line)] px-6 py-4 font-mono text-xs uppercase tracking-[.12em] hover:border-[color:var(--violet)]">Edit details</button>
+          </div>
+          <div id="payment-return" class="mt-6 hidden rounded-2xl border border-amber-300 bg-amber-50 p-4" role="status">
+            <p class="font-semibold text-amber-950">Checkout opened in a new tab</p>
+            <p class="mt-1 text-sm text-amber-900">After completing checkout, return here and send your application. Payment will remain marked Pending until the RetailX team verifies it.</p>
+            <a id="whatsapp-button" class="btn-whatsapp mt-4 inline-flex w-full items-center justify-center rounded-full px-6 py-4 text-center font-mono text-xs uppercase tracking-[.1em] sm:w-auto" target="_blank" rel="noopener noreferrer">Submit Registration on WhatsApp ↗</a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="border-t border-[color:var(--line)] px-5 py-8 text-center text-xs text-[color:var(--muted)] sm:px-6">
+    <p>© 2026 RetailX. <a class="underline underline-offset-4 hover:text-[color:var(--violet)]" href="/">Back to RetailX</a></p>
+    <p class="mt-2">Questions? <a class="underline underline-offset-4 hover:text-[color:var(--violet)]" href="https://wa.me/919656778508">Chat with our team</a></p>
+  </footer>
+  <script>
+    (() => {
+      const form = document.getElementById('partner-form');
+      const error = document.getElementById('form-error');
+      const review = document.getElementById('review-step');
+      const summary = document.getElementById('registration-summary');
+      const paymentReturn = document.getElementById('payment-return');
+      const payButton = document.getElementById('pay-button');
+      const whatsappButton = document.getElementById('whatsapp-button');
+      const paymentUrl = 'https://razorpay.com/payment-link/plink_TIvxE12DZ3a2us';
+      const whatsappNumber = '919656778508';
+      let registration = null;
+
+      const displayValue = (value) => value.trim() || 'Not provided';
+      const addSummaryRow = (label, value) => {
+        const row = document.createElement('div');
+        row.className = 'summary-row';
+        const term = document.createElement('dt');
+        term.className = 'text-sm text-[color:var(--muted)]';
+        term.textContent = label;
+        const detail = document.createElement('dd');
+        detail.className = 'max-w-[65%] break-words text-right text-sm font-semibold';
+        detail.textContent = value;
+        row.append(term, detail);
+        summary.append(row);
+      };
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        error.classList.add('hidden');
+        const name = form.elements.fullName.value.trim();
+        const email = form.elements.email.value.trim();
+        const phone = form.elements.phone.value.trim();
+        const charges = form.elements.charges.value;
+        const services = form.elements.services.value.trim();
+        const phoneDigits = phone.replace(/\D/g, '');
+
+        if (!form.reportValidity()) return;
+        if (name.length < 2 || !/[\p{L}]/u.test(name)) {
+          form.elements.fullName.setCustomValidity('Enter your full name.');
+          form.elements.fullName.reportValidity();
+          form.elements.fullName.setCustomValidity('');
+          return;
+        }
+        if (phoneDigits.length < 7 || phoneDigits.length > 15) {
+          error.textContent = 'Enter a valid phone number with 7 to 15 digits.';
+          error.classList.remove('hidden');
+          form.elements.phone.focus();
+          return;
+        }
+        if (!Number.isFinite(Number(charges)) || Number(charges) < 0) {
+          error.textContent = 'Enter a valid expected charge of zero or more.';
+          error.classList.remove('hidden');
+          form.elements.charges.focus();
+          return;
+        }
+
+        registration = { name, email, phone, charges: Number(charges), services };
+        summary.replaceChildren();
+        addSummaryRow('Full name', registration.name);
+        addSummaryRow('Email address', registration.email);
+        addSummaryRow('WhatsApp / mobile', registration.phone);
+        addSummaryRow('Expected charges', `₹${registration.charges.toLocaleString('en-IN')}`);
+        addSummaryRow('Services or skills', displayValue(registration.services));
+        paymentReturn.classList.add('hidden');
+        review.classList.remove('hidden');
+        review.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        document.getElementById('review-title').focus?.();
+      });
+
+      document.getElementById('edit-button').addEventListener('click', () => {
+        review.classList.add('hidden');
+        paymentReturn.classList.add('hidden');
+        form.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        form.elements.fullName.focus();
+      });
+
+      payButton.addEventListener('click', () => {
+        if (!registration) return;
+        const checkout = window.open(paymentUrl, '_blank', 'noopener,noreferrer');
+        if (!checkout) {
+          error.textContent = 'Your browser blocked the Razorpay tab. Allow pop-ups for this site and select Pay & Join Us again.';
+          error.classList.remove('hidden');
+          return;
+        }
+        const lines = [
+          'New Partner Registration',
+          '',
+          `Name: ${registration.name}`,
+          `Email: ${registration.email}`,
+          `Phone: ${registration.phone}`,
+          `Expected Charges: ₹${registration.charges.toLocaleString('en-IN')}`,
+          `Services: ${displayValue(registration.services)}`,
+          '',
+          'Payment Status: Pending'
+        ];
+        whatsappButton.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+        paymentReturn.classList.remove('hidden');
+        paymentReturn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    })();
+  </script>
+</body>
+</html>
